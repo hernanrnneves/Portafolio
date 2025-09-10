@@ -1,0 +1,29 @@
+#sobre-mi {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #ececec;
+}
+
+#sobre-mi h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.7rem;
+  font-weight: 700;
+  color: #4b5cff;
+}
+
+#sobre-mi p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+  margin: 0;
+}
+
+#sobre-mi strong {
+  color: #222;
+}
+
+#sobre-mi em {
+  color: #4b5cff;
+  font-style: normal;
+  font-weight: 500;
+}

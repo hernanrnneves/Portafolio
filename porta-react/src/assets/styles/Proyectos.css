@@ -1,0 +1,21 @@
+.proyecto {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+}
+
+
+.proyecto a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  text-decoration: none;
+  color: #007BFF;
+  font-weight: bold;
+}
+
+.proyecto a:hover {
+  color: #0056b3;
+}
